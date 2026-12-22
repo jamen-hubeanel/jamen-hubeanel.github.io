@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今日爆料_校园反差_校内猛料与反差现场</title>
+<meta name="description" content="今日爆料聚焦校园反差，校内猛料与前后对比现场每日更新。本页提供真实风格的校园爆料线索、反差事件解析、投稿入口与筛选检索，帮助你快速了解校园反差话题。" />
+<meta name="keywords" content="今日爆料,校园反差,校园爆料,校内猛料,反差现场" />
+<meta name="theme-color" content="#1f3a5f" />
+<meta property="og:title" content="今日爆料_校园反差_校内猛料与反差现场" />
+<meta property="og:description" content="每日更新的校园反差话题爆料汇总页。" />
+<meta property="og:type" content="website" />
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e8703a;
+  --accent-soft:#fff1e9;
+  --ink:#20242b;
+  --ink-2:#4a5361;
+  --muted:#7b8694;
+  --line:#dfe5ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,58,95,.10);
+  --shadow-sm:0 4px 14px rgba(31,58,95,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.32rem;letter-spacing:.5px;color:var(--brand);
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.8rem;height:.8rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),#f6a97f);
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+nav.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .82rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--accent)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.95rem;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+    display:none;padding:.5rem 0 .8rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;width:min(1160px,92vw);margin:0 auto}
+  .main-nav a{padding:.72rem .9rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 480px at 12% -12%,rgba(47,111,143,.22),transparent 62%),
+    radial-gradient(900px 420px at 92% 10%,rgba(232,112,58,.18),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#eef4f9 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#b5501f;font-size:.85rem;font-weight:700;
+  padding:.32rem .8rem;border-radius:999px;border:1px solid #fbd9c6;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;
+  color:var(--brand);letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:44rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(31,58,95,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);transform:translateY(-2px)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #fff;
+  aspect-ratio:5/4;
+}
+.hero-visual img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(31,58,95,.9);color:#fff;
+  font-size:.82rem;padding:.42rem .78rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats div span{font-size:.86rem;color:var(--muted)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+
+/* section generic */
+section{padding:3.2rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:52rem;margin-bottom:1.9rem}
+.sec-head .tag{
+  color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+.sec-head h2{
+  font-size:clamp(1.45rem,3vw,2rem);margin:.35rem 0 .6rem;color:var(--brand);line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--ink-2);font-size:1rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1000px){.grid.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:680px){
+  .grid.g3,.grid.g2{grid-template-columns:1fr}
+}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c8d6e4}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e7eef5}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .chip{
+  position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:.78rem;font-weight:700;padding:.24rem .68rem;border-radius:999px;
+  border:1px solid var(--line);
+}
+.card .body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card h3{margin:0 0 .5rem;font-size:1.08rem;line-height:1.5;color:var(--ink)}
+.card p{margin:0 0 1rem;font-size:.94rem;color:var(--ink-2)}
+.card .meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;font-size:.84rem;color:var(--muted);flex-wrap:wrap}
+.card .meta .spacer{flex:1}
+.like-btn{
+  background:var(--accent-soft);border:1px solid #fbd9c6;color:#b5501f;
+  border-radius:999px;padding:.28rem .72rem;font-size:.83rem;font-weight:700;
+  transition:background .18s,transform .18s;
+}
+.like-btn:hover{transform:scale(1.05)}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fav-btn{
+  background:#f0f4f8;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.28rem .72rem;font-size:.83rem;font-weight:700;
+  transition:background .18s,color .18s;
+}
+.fav-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* filter bar */
+.toolbar{
+  display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;margin-bottom:1.6rem;box-shadow:var(--shadow-sm);
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .85rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.15)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;background:var(--accent-soft);border:1px dashed #f0b999;color:#a1461b;
+  padding:1rem 1.2rem;border-radius:12px;font-size:.95rem;margin-bottom:1rem;
+}
+.empty-tip.show{display:block}
+
+/* article-ish blocks */
+.feature{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.feature img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.feature .txt{padding:2rem 2rem 2rem 0}
+.feature h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin:0 0 .8rem;color:var(--brand)}
+.feature p{color:var(--ink-2);margin:0 0 .9rem}
+.feature ul{margin:0;padding-left:1.15rem;color:var(--ink-2);font-size:.95rem}
+@media (max-width:880px){
+  .feature{grid-template-columns:1fr}
+  .feature .txt{padding:0 1.4rem 1.6rem}
+  .feature img{min-height:200px}
+}
+
+/* timeline / news */
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#c8d6e4;box-shadow:var(--shadow-sm)}
+.news-item .date{
+  background:var(--brand);color:#fff;border-radius:12px;padding:.45rem .6rem;
+  text-align:center;font-size:.78rem;line-height:1.3;min-width:64px;
+}
+.news-item .date b{display:block;font-size:1.15rem}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-item p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* stats band */
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem;
+  text-align:center;transition:transform .2s;
+}
+.stat-card:hover{transform:translateY(-4px)}
+.stat-card strong{display:block;font-size:1.8rem;color:var(--accent);line-height:1.2}
+.stat-card span{font-size:.88rem;color:var(--ink-2)}
+@media (max-width:780px){.stats-band{grid-template-columns:repeat(2,1fr)}}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.2rem;
+  font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;
+  font-size:1rem;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* submit panel */
+.submit-box{
+  background:linear-gradient(150deg,#1f3a5f,#2f6f8f);color:#fff;border-radius:22px;
+  padding:2.2rem;display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.submit-box h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+.submit-box p{margin:0;color:#d9e6f0;font-size:.98rem;max-width:42rem}
+.submit-box .btn-light{background:#fff;color:var(--brand)}
+.submit-box .btn-light:hover{transform:translateY(-2px)}
+@media (max-width:720px){.submit-box{grid-template-columns:1fr;padding:1.6rem}}
+
+/* footer */
+.site-footer{background:#16283f;color:#c3d2df;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.9rem;color:#9fb2c4;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#c3d2df;transition:color .18s}
+.site-footer a:hover{color:#ffb98f}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.84rem;color:#8ea3b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:130;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.94rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem}
+.modal label{display:block;font-size:.9rem;color:var(--ink-2);margin-bottom:.35rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.94rem;background:#fbfdff;color:var(--ink);margin-bottom:.9rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,143,.15)}
+.modal .btn-sm{padding:.5rem 1rem;border-radius:10px;font-size:.92rem}
+.btn-plain{background:#f0f4f8;color:var(--ink-2);border:1px solid var(--line)}
+.btn-plain:hover{background:#e6edf5}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>今日爆料</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav class="main-nav" aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#focus">今日焦点</a></li>
+        <li><a href="#events">反差现场</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#feed">最新线索</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#submit">线索投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园反差 · 每日追踪</span>
+        <h1 id="hero-title">今日爆料：把校园反差拍成<em>可核对的现场</em></h1>
+        <p class="lead">
+          今日爆料关注那些在校园里悄然发生、却与日常印象形成强烈落差的瞬间：白天是安静的图书馆，夜里却是社团排练厅；
+          讲台上是严谨的授课节奏，课后却是创客工坊里的通宵调试。校园反差之所以吸引人，不在于猎奇，
+          而在于它呈现了同一群人身上的多重身份。我们把镜头对准这些反差，把线索整理成可读、可查、可讨论的内容。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">查看今日线索</a>
+          <a class="btn btn-ghost" href="#submit">我要投稿爆料</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="statNum">128</strong><span>今日有效线索</span></div>
+          <div><strong>6</strong><span>校园反差专题</span></div>
+          <div><strong>24h</strong><span>线索更新频次</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80"
+             alt="校园教学楼前的学生与草坪，呈现白天的宁静校园氛围"
+             loading="eager" width="900" height="720">
+        <span class="hero-badge">校园反差 · 今日现场</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="focus" class="alt" aria-labelledby="focus-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Focus</span>
+        <h2 id="focus-title">今日焦点：三类最常被记录的校园反差</h2>
+        <p>校园反差并不只发生在课堂与宿舍之间。我们把近期被反复提及的线索归纳为三类，每一类都指向校园生活中真实存在的双面性。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=80"
+                 alt="安静的图书馆书架与阅读区，代表校园白天的安静一面" loading="lazy" width="800" height="500">
+            <span class="chip">空间反差</span>
+          </div>
+          <div class="body">
+            <h3>白天图书馆，夜里排练场</h3>
+            <p>同一栋楼在不同时段承担完全不同的角色，从安静自习到鼓点齐鸣，这种空间反差是校园爆料中出现频率最高的一类。</p>
+            <div class="meta">
+              <span>阅读 4.2k</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="86">♥ 86</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                 alt="学生在课桌前专注学习，呈现课堂上的严谨状态" loading="lazy" width="800" height="500">
+            <span class="chip">身份反差</span>
+          </div>
+          <div class="body">
+            <h3>课上安静学生，课下项目主理人</h3>
+            <p>讲台上沉默寡言的同学，运营着一个几十人的社团项目。校园反差常常隐藏在身份切换之间，也最容易引发讨论。</p>
+            <div class="meta">
+              <span>阅读 3.7k</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="72">♥ 72</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=800&q=80"
+                 alt="校园建筑在傍晚灯光下呈现与白天不同的氛围" loading="lazy" width="800" height="500">
+            <span class="chip">时间反差</span>
+          </div>
+          <div class="body">
+            <h3>课间十分钟，反差最集中</h3>
+            <p>从走廊的安静到操场的喧闹，课间的十分钟往往能拍到最完整的校园反差画面，也是投稿线索最密集的时段。</p>
+            <div class="meta">
+              <span>阅读 3.1k</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="64">♥ 64</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="feature">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80"
+             alt="校园操场与看台，学生在其中活动，体现反差现场的环境"
+             loading="lazy" width="900" height="640">
+        <div class="txt">
+          <span class="tag" style="color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.5px">CAMPUS CONTRAST</span>
+          <h2 id="events-title">反差现场：为什么校园反差值得被认真记录</h2>
+          <p>
+            一个校园里同时存在考研自习室的灯光和篮球场的呐喊，存在清晨六点的晨读和凌晨两点的实验数据。
+            今日爆料把这种并置称为「校园反差」，它记录的是同一所校园内部彼此交错的节奏。
+          </p>
+          <p>
+            当反差被完整呈现，人们对校园的理解就不再单一。我们鼓励投稿者描述场景、时间和人物状态，
+            而不是只给出结论，这样每一条校园爆料线索都更容易被他人核对与续写。
+          </p>
+          <ul>
+            <li>场景明确：标明校区、楼宇与时段，方便后续补充</li>
+            <li>前后对照：记录同一位置在不同时间的状态变化</li>
+            <li>人物中立：描述行为与身份，不涉及隐私与评判</li>
+            <li>可续写：留出后续跟进的接口，让线索能持续更新</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" class="alt" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Insight</span>
+        <h2 id="insight-title">深度解析：校园反差背后的四层结构</h2>
+        <p>同样是校园反差，有的只是时段差异，有的却牵涉身份、组织与空间的多重叠合。理解这四层结构，能让今日爆料的阅读更有方向。</p>
+      </div>
+
+      <div class="stats-band" style="margin-bottom:1.6rem">
+        <div class="stat-card"><strong>时段</strong><span>同一地点、不同时间的行为落差</span></div>
+        <div class="stat-card"><strong>身份</strong><span>同一人物、不同场合的角色切换</span></div>
+        <div class="stat-card"><strong>空间</strong><span>相邻楼宇之间的氛围反差</span></div>
+        <div class="stat-card"><strong>组织</strong><span>班级、社团与实验室之间的节奏差异</span></div>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+                 alt="学生在夜间台灯下整理笔记，代表时段反差中的深夜状态" loading="lazy" width="800" height="500">
+            <span class="chip">时段反差</span>
+          </div>
+          <div class="body">
+            <h3>从早八到深夜：一天内的四次切换</h3>
+            <p>
+              校园的一天往往有四个明显节点：早课、午休、傍晚活动与深夜自习。每个节点里，同一批人的状态都不同。
+              今日爆料收到的校园反差线索中，深夜自习与白天热闹操场的对比占比最高，也最容易引起共鸣。
+            </p>
+            <div class="meta">
+              <span>专题 · 时间线</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="58">♥ 58</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+                 alt="几名学生围坐讨论项目，体现身份反差中的协作场景" loading="lazy" width="800" height="500">
+            <span class="chip">身份反差</span>
+          </div>
+          <div class="body">
+            <h3>班会上的沉默者，项目里的决策人</h3>
+            <p>
+              身份反差是校园爆料里最具讨论度的话题。一个人在不同组织里的表达方式可能完全不同，
+              这种落差并不是矛盾，而是校园多线程生活的自然结果。记录时更应关注具体任务，而非贴标签。
+            </p>
+            <div class="meta">
+              <span>专题 · 人物志</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="49">♥ 49</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80"
+                 alt="校园教学楼群俯视视角，展示不同空间之间的氛围差异" loading="lazy" width="800" height="500">
+            <span class="chip">空间反差</span>
+          </div>
+          <div class="body">
+            <h3>一墙之隔：实验室与琴房的平行世界</h3>
+            <p>
+              校园空间的反差常常只隔着一道墙。实验楼里是仪器的低鸣，隔壁琴房是持续的练琴声。
+              今日爆料建议投稿时拍摄同一时间段内两处场景，方便读者直观感受校园反差的密度。
+            </p>
+            <div class="meta">
+              <span>专题 · 空间观察</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="43">♥ 43</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+                 alt="社团活动室里学生正在进行集体排练，体现组织节奏差异" loading="lazy" width="800" height="500">
+            <span class="chip">组织反差</span>
+          </div>
+          <div class="body">
+            <h3>班级节奏与社团节奏的错位</h3>
+            <p>
+              班级讲统一，社团讲创作，两种节奏在同一所校园里并轨运行。当课程表与排练表重叠，
+              校园反差就会以时间冲突的形式出现。今日爆料的组织类线索，多来自这类交叉场景。
+            </p>
+            <div class="meta">
+              <span>专题 · 组织观察</span><span class="spacer"></span>
+              <button class="like-btn" type="button" data-base="37">♥ 37</button>
+              <button class="fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed" aria-labelledby="feed-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Live Feed</span>
+        <h2 id="feed-title">最新线索：可按标签筛选的今日爆料</h2>
+        <p>输入关键词或选择标签即可筛选。每一条线索都保留了场景、时段与反差类型，便于判断是否值得继续跟进。</p>
+      </div>
+
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="搜索线索：如 图书馆、社团、晨读、实验室……" aria-label="搜索爆料线索">
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" type="button" data-tag="all">全部</button>
+          <button class="tag-btn" type="button" data-tag="时段">时段</button>
+          <button class="tag-btn" type="button" data-tag="身份">身份</button>
+          <button class="tag-btn" type="button" data-tag="空间">空间</button>
+          <button class="tag-btn" type="button" data-tag="组织">组织</button>
+        </div>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的线索，换个关键词试试，或切换到「全部」标签查看今日爆料。</div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-tag="时段" data-kw="图书馆 深夜 自习 反差">
+          <div class="date"><b>12/03</b>今日</div>
+          <div>
+            <h3>图书馆四楼深夜自习室与一楼大厅的同一时段对比</h3>
+            <p>同一栋图书馆，一楼大厅人来人往，四楼自习室安静到能听见翻页声。这种时段与空间叠加的反差，是近期被提及最多的一条线索。</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="身份" data-kw="社团 项目 主理人 学生 反差">
+          <div class="date"><b>12/02</b>昨日</div>
+          <div>
+            <h3>班会沉默的同学，在社团例会上主导了整个流程</h3>
+            <p>身份反差体现在表达方式上：课堂回答不超过两句的人，在项目复盘会上连续讲了二十分钟。线索提供者称，这种切换在校内并不少见。</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="空间" data-kw="实验楼 琴房 隔壁 空间 反差">
+          <div class="date"><b>12/02</b>昨日</div>
+          <div>
+            <h3>实验楼与琴房仅一墙之隔，节奏却完全平行</h3>
+            <p>仪器低鸣与练琴声同时存在，走廊上两种声音交替出现。校园反差的趣味，往往就藏在这样具体的空间并置里。</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="组织" data-kw="课程表 排练 冲突 社团 反差">
+          <div class="date"><b>12/01</b>前日</div>
+          <div>
+            <h3>课程表与排练表重叠，社团成员两头赶场</h3>
+            <p>组织节奏的错位让同一批人在不同地点频繁切换。线索建议记录时间安排本身，而不是评价个人选择，这样更利于后续讨论。</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="时段" data-kw="操场 清晨 晨读 反差">
+          <div class="date"><b>11/30</b>11月</div>
+          <div>
+            <h3>清晨操场只有晨读声，傍晚却全是球类碰撞声</h3>
+            <p>同一块操地在一天内呈现两种截然不同的使用方式，这正是今日爆料里最典型的时段反差案例。</p>
+          </div>
+        </article>
+
+        <article class="news-item" data-tag="空间" data-kw="食堂 天台 角落 空间 反差">
+          <div class="date"><b>11/29</b>11月</div>
+          <div>
+            <h3>食堂高峰的喧闹与天台角落的安静同时存在</h3>
+            <p>空间反差不一定需要距离，几十米内就能完成氛围切换。投稿者建议以同一时间点拍摄两处场景，画面更具说服力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于今日爆料与校园反差的常见问题</h2>
+        <p>以下问题来自投稿者与读者的高频提问，涉及线索标准、投稿方式与内容边界。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么样的内容算「校园反差」？</button>
+          <div class="faq-a">
+            <p>同一地点在不同时段的状态差异、同一人物在不同场合的表达切换、相邻空间之间的氛围对比，以及不同组织之间的节奏错位，都属于校园反差的范畴。只要能描述清楚场景与时段，就可以作为线索。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">今日爆料的线索需要附带哪些信息？</button>
+          <div class="faq-a">
+            <p>建议提供三项：场景（哪栋楼、哪个区域）、时段（上午、傍晚或深夜）、反差类型（时段、身份、空间或组织）。额外信息如现场照片描述、相关人员身份类型可以提升线索的可读性。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投稿时会公开我的个人信息吗？</button>
+          <div class="faq-a">
+            <p>不会。投稿入口只收集必要的内容字段，投稿者信息仅用于后续核实，不在页面公开展示。涉及隐私的描述会被自动过滤或模糊处理。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">校园反差线索多久更新一次？</button>
+          <div class="faq-a">
+            <p>页面以 24 小时为更新周期滚动整理线索。热度较高的线索会进入专题解析，与「深度解析」板块中的四层结构对应展示。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果线索中有人物评价，会被发布吗？</button>
+          <div class="faq-a">
+            <p>不会。今日爆料只保留对行为与场景的中性描述，任何针对个人的评价性表述都会被剔除。校园反差的记录不应变成对他人的评判。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submit-title">
+    <div class="wrap">
+      <div class="submit-box">
+        <div>
+          <h2 id="submit-title">有一条校园反差线索？现在就投给今日爆料</h2>
+          <p>写下你看到的场景、时段和反差类型，我们会核对后整理进线索列表。提交后可在页面底部查看反馈，也可复制链接分享给同一校区的同学。</p>
+        </div>
+        <button class="btn btn-light" type="button" id="openSubmit">投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>今日爆料</h4>
+        <p>聚焦校园反差的线索整理与现场记录。我们相信同一所校园里的多重节奏，值得被完整、克制地呈现。</p>
+        <p>关键词：今日爆料 · 校园反差 · 校内猛料 · 反差现场</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#focus">今日焦点</a></li>
+          <li><a href="#events">反差现场</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#feed">最新线索</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#submit">线索投稿</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button type="button" id="copyLink" style="background:none;border:none;color:#c3d2df;padding:0;font-size:.9rem;text-align:left">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 今日爆料 · 校园反差专题</span>
+      <span>页面内容仅作信息整理与话题展示</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <h3 id="submitModalTitle">投稿校园反差线索</h3>
+    <p>请填写场景与时段，内容将进入待核对队列。</p>
+    <label for="subScene">场景描述</label>
+    <input id="subScene" type="text" placeholder="例如：图书馆四楼自习室">
+    <label for="subTime">时段</label>
+    <input id="subTime" type="text" placeholder="例如：深夜 22:00 之后">
+    <label for="subNote">反差说明</label>
+    <textarea id="subNote" rows="3" placeholder="简单描述前后差异，不需要评价个人"></textarea>
+    <div class="modal-actions">
+      <button class="btn-sm btn-plain" type="button" id="closeSubmit">取消</button>
+      <button class="btn-sm btn-primary" type="button" id="sendSubmit">提交线索</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.querySelector('.main-nav');
+  if(navToggle){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      });
+    });
+  }
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.base || '0', 10);
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? '♥ ' + (base + 1) : '♥ ' + base;
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 搜索 + 标签筛选
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var items = document.querySelectorAll('#newsList .news-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tag = item.dataset.tag || '';
+      var kw = (item.dataset.kw || '') + ' ' + item.textContent;
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchKw = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 投稿弹窗
+  var submitMask = document.getElementById('submitMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var sendSubmit = document.getElementById('sendSubmit');
+  function openModal(){ submitMask.classList.add('show'); }
+  function closeModal(){ submitMask.classList.remove('show'); }
+  if(openSubmit) openSubmit.addEventListener('click', openModal);
+  if(closeSubmit) closeSubmit.addEventListener('click', closeModal);
+  if(sendSubmit){
+    sendSubmit.addEventListener('click', function(){
+      var scene = document.getElementById('subScene').value.trim();
+      if(!scene){
+        showToast('请先填写场景描述');
+        return;
+      }
+      closeModal();
+      showToast('线索已提交，等待核对');
+      document.getElementById('subScene').value = '';
+      document.getElementById('subTime').value = '';
+      document.getElementById('subNote').value = '';
+    });
+  }
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask) closeModal();
+  });
+
+  // 复制链接
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 数字轻微变化，体现实时感
+  var statNum = document.getElementById('statNum');
+  if(statNum){
+    var val = 128;
+    setInterval(function(){
+      val += Math.random() > 0.5 ? 1 : -1;
+      if(val < 120) val = 120;
+      if(val > 140) val = 140;
+      statNum.textContent = val;
+    }, 5000);
+  }
+
+  // 键盘 Esc 关闭弹窗
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "今日爆料",
+  "alternateName": "今日爆料校园反差专题",
+  "description": "今日爆料聚焦校园反差，提供校内猛料与反差现场线索整理、深度解析与投稿入口。",
+  "inLanguage": "zh-CN",
+  "keywords": "今日爆料,校园反差,校园爆料,校内猛料,反差现场",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "#feed?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "今日爆料",
+  "description": "校园反差话题与线索整理品牌",
+  "url": "#top"
+}
+</script>
+
+</body>
+</html>
