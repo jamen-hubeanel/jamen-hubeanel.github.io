@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短视频带货的详细流程_从选品到复盘的实操指南_短视频带货全流程解析</title>
+<meta name="description" content="短视频带货的详细流程全解析：从账号定位、选品备货、脚本分镜、拍摄剪辑到投流放大与数据复盘，梳理七个关键环节与常见避坑点，适合新手与团队落地执行。">
+<meta name="keywords" content="短视频带货的详细流程,短视频带货流程,短视频带货新手入门,选品,脚本分镜,投流复盘">
+<meta name="author" content="流衡短视频带货">
+<meta name="theme-color" content="#123a5e">
+<link rel="canonical" href="https://example.com/short-video-selling-flow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta property="og:type" content="website">
+<meta property="og:title" content="短视频带货的详细流程_从选品到复盘的实操指南">
+<meta property="og:description" content="拆解短视频带货的详细流程：定位、选品、脚本、拍摄、发布、投流、复盘七步落地，附常见问题解答。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "流衡短视频带货",
+      "url": "https://example.com/short-video-selling-flow",
+      "inLanguage": "zh-CN",
+      "description": "介绍短视频带货的详细流程，覆盖账号定位、选品备货、脚本分镜、拍摄剪辑、发布投流与数据复盘。",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "Organization",
+      "name": "流衡短视频带货",
+      "url": "https://example.com/",
+      "slogan": "把短视频带货的详细流程讲清楚",
+      "knowsAbout": ["短视频带货的详细流程", "选品备货", "脚本分镜", "投流复盘"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "短视频带货的详细流程第一步应该做什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先做账号定位与人货匹配，明确目标人群、主推品类和内容风格，再进入选品环节，避免边拍边换方向导致标签混乱。"}
+        },
+        {
+          "@type": "Question",
+          "name": "新手做短视频带货每天要发几条视频？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议前期每天稳定发布1到2条，保证素材量与测试节奏，同时留出时间研究数据和优化脚本，而不是盲目堆数量。"}
+        },
+        {
+          "@type": "Question",
+          "name": "短视频带货投流什么时候开始？",
+          "acceptedAnswer": {"@type": "Answer", "text": "自然流量下视频完播率和点击率表现稳定后再小额投放，先用小预算测试人群包，确认转化成本可接受后再放量。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1f6f8b;
+  --accent:#e8833a;
+  --accent-soft:#fdeee1;
+  --ink:#1d2733;
+  --muted:#5c6b7a;
+  --line:#dfe6ed;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,94,.08);
+  --shadow-hover:0 14px 34px rgba(18,58,94,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;color:var(--brand);letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.94rem;color:var(--ink);font-weight:500;
+}
+.nav a:hover,.nav a:focus{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav a:active{transform:translateY(1px);}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(232,131,58,.22),transparent 60%),
+    linear-gradient(160deg,#0f3250 0%,#123a5e 45%,#1f6f8b 100%);
+  color:#eaf2f8;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.12),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.8rem);align-items:center;position:relative;z-index:1;}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 .9rem;color:#fff;letter-spacing:.01em;
+}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#d3e2ee;margin:0 0 1.5rem;max-width:44ch;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.hero-badges span{
+  font-size:.82rem;padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#e8f2f9;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  font:inherit;font-weight:700;padding:.7rem 1.25rem;border-radius:11px;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn:active{transform:translateY(0);}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(232,131,58,.35);}
+.btn-primary:hover{background:#f0954f;color:#fff;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem;}
+.hero-stats div{min-width:110px;}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats small{color:#b9cfe0;font-size:.82rem;}
+
+/* 通用 section */
+.section{padding:clamp(2.4rem,6vw,4rem) 0;}
+.section.alt{background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:70ch;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-soft);padding:.2rem .65rem;border-radius:6px;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.35rem,2.8vw,1.95rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand);}
+h3{font-size:clamp(1.05rem,1.8vw,1.2rem);margin:0 0 .5rem;color:var(--brand);}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* 流程网格 */
+.flow-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+.flow-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+  position:relative;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.flow-card:hover,.flow-card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d6e6;}
+.flow-num{
+  position:absolute;top:-.8rem;left:1.1rem;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 4px 12px rgba(18,58,94,.28);
+}
+.flow-card h3{margin-top:.7rem;}
+.flow-card p{margin:0;color:var(--muted);font-size:.95rem;}
+.flow-card .tag{
+  display:inline-block;margin-top:.8rem;font-size:.78rem;padding:.15rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#a35a1f;font-weight:600;
+}
+
+/* 图文并排 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .2rem 0;}
+.split .text p{color:var(--muted);}
+.split .text ul{padding-left:1.2rem;color:var(--muted);}
+.split .text li{margin-bottom:.45rem;}
+
+/* 筛选与卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);
+  font:inherit;font-size:.88rem;padding:.4rem .9rem;border-radius:999px;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 220px;min-width:180px;font:inherit;padding:.65rem .9rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#94a3b1;}
+.search-box button{
+  font:inherit;font-weight:700;cursor:pointer;padding:.65rem 1.2rem;border-radius:11px;border:0;
+  background:var(--brand-2);color:#fff;transition:background .18s ease;
+}
+.search-box button:hover{background:var(--brand);}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.news-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#e7eef4;}
+.news-card figure img{width:100%;height:100%;object-fit:cover;}
+.news-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1 1 auto;}
+.news-body h3{font-size:1.05rem;margin:0;}
+.news-body p{margin:0;color:var(--muted);font-size:.93rem;flex:1 1 auto;}
+.news-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.83rem;color:#7a8998;padding-top:.3rem;border-top:1px dashed var(--line);}
+.news-actions{display:flex;gap:.5rem;}
+.icon-btn{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;font:inherit;font-size:.82rem;padding:.25rem .7rem;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fdeaea;border-color:#f0b9b9;color:#c0392b;}
+.icon-btn.saved{background:#eaf5ee;border-color:#b6e0c4;color:#1d7a48;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;cursor:pointer;background:#fff;border:0;font:inherit;font-weight:700;
+  color:var(--brand);padding:1rem 3rem 1rem 1.1rem;position:relative;display:block;
+}
+.faq-q:hover{background:#f7fafc;}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--accent);line-height:1;transition:transform .2s ease;
+}
+.faq-item.open .faq-q::after{content:"−";transform:translateY(-50%) rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;font-size:.95rem;}
+
+/* 数据表现条 */
+.kpi-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+.kpi{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.1rem 1.2rem;
+}
+.kpi b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.kpi span{font-size:.86rem;color:var(--muted);}
+
+/* 评论 */
+.comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.comment-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;}
+.comment-list strong{color:var(--brand);font-size:.94rem;}
+.comment-list p{margin:.3rem 0 0;color:var(--muted);font-size:.92rem;}
+.comment-list .who{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:#8a98a6;}
+.avatar{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700;}
+
+/* 页脚 */
+footer{background:#0f2c46;color:#c6d6e4;padding:2.4rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem;}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em;}
+footer p{font-size:.9rem;color:#a9bfd2;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+footer a{color:#c6d6e4;font-size:.9rem;}
+footer a:hover{color:#ffd0a3;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa8bd;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,58,94,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .2s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);z-index:80;
+  background:#1d2733;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,44,70,.55);z-index:90;display:none;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:560px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal p{color:var(--muted);font-size:.95rem;}
+.modal .modal-close{
+  float:right;border:0;background:#eef3f8;color:var(--brand);border-radius:8px;cursor:pointer;
+  font:inherit;font-weight:700;padding:.3rem .7rem;
+}
+.modal .modal-close:hover{background:#e0eaf3;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);background:#fff;
+    border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+    flex-direction:column;align-items:stretch;padding:.5rem;display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;}
+  .topbar-inner{position:relative;}
+  .hero{padding:2rem 0 2.4rem;}
+  .hero-stats{gap:1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .news-meta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="流衡短视频带货 首页">
+      <span class="logo-mark" aria-hidden="true">流衡</span>
+      流衡短视频带货
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#top">首页</a>
+      <a href="#flow">七步流程</a>
+      <a href="#script">脚本分镜</a>
+      <a href="#filter">环节筛选</a>
+      <a href="#data">数据复盘</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">同行观点</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">短视频带货的<span>详细流程</span>，从选品到复盘一次讲透</h1>
+        <p class="lead">很多人卡在“知道要做短视频带货，却不知道每一步该怎么排”。这份指南把短视频带货的详细流程拆成七个可执行环节，配真实节奏、检查清单和避坑提醒，照着做就能跑通第一轮闭环。</p>
+        <div class="hero-badges">
+          <span>7 个关键环节</span>
+          <span>从零起点适用</span>
+          <span>含投流与复盘</span>
+          <span>2026 年 12 月更新</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#flow">查看完整流程</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><b>7 步</b><small>标准执行路径</small></div>
+          <div><b>28 项</b><small>逐条可勾选清单</small></div>
+          <div><b>3 类</b><small>常见数据复盘模型</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="短视频带货拍摄现场，手机支架与补光灯前摆放待展示的商品" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 七步流程 -->
+  <section class="section" id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">七步实操</span>
+        <h2 id="flowTitle">短视频带货的详细流程：七个环节环环相扣</h2>
+        <p>流程的价值在于顺序。先定位再选品，先脚本再拍摄，先测款再投流，顺序错了，后面的力气大多会花在返工上。下面七个环节建议按序推进，每个环节都给出判断标准和完成标志。</p>
+      </div>
+      <div class="flow-grid">
+        <article class="flow-card">
+          <span class="flow-num">1</span>
+          <h3>账号定位与人货匹配</h3>
+          <p>先想清楚给谁看、卖什么、用什么人设讲。定位阶段要确定目标人群画像、主推品类和内容风格，让主页头像、昵称、简介和置顶视频形成一条线。完成标志是能一句话说清账号解决什么问题。</p>
+          <span class="tag">方向校准</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">2</span>
+          <h3>选品与备货评估</h3>
+          <p>选品看四件事：需求是否真实、客单价是否匹配人群、供应是否稳定、售后是否可控。小团队先从少量样品跑测试，把库存压力放在后台，用评论和私信收集真实反馈再决定补货。</p>
+          <span class="tag">供应链基础</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">3</span>
+          <h3>脚本与分镜设计</h3>
+          <p>短视频带货的详细流程里，脚本决定了前 3 秒能否留住人。按“钩子—痛点—演示—信任—行动”五段写，每段标注镜头景别、台词和字幕，分镜表越具体，拍摄越省时间。</p>
+          <span class="tag">内容骨架</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">4</span>
+          <h3>拍摄与剪辑执行</h3>
+          <p>拍摄保证画面稳定、声音清楚、商品细节可见；剪辑控制节奏，把无效铺垫全部剪掉。字幕、音乐、封面三件事提前定统一规范，避免每条视频风格漂移。</p>
+          <span class="tag">生产标准化</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">5</span>
+          <h3>发布与挂车设置</h3>
+          <p>发布前检查标题关键词、话题标签、商品链接和优惠设置。发布时间参考账号历史数据里完播最高的时段，首轮测试保持固定时段，便于对比不同内容的效果。</p>
+          <span class="tag">转化入口</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">6</span>
+          <h3>投流放大与人群测试</h3>
+          <p>自然流量跑出稳定完播和点击后再小额投放。先测人群包，再测素材，预算按阶梯递增，单条视频的转化成本高于可承受值时立刻停投，不要用预算硬撑。</p>
+          <span class="tag">增长加速</span>
+        </article>
+        <article class="flow-card">
+          <span class="flow-num">7</span>
+          <h3>数据复盘与内容迭代</h3>
+          <p>把完播率、点击率、转化率和客单价放在一起看，找出掉得最狠的那一环。复盘结论要落到具体动作，比如换钩子、改演示方式或调整价格锚点，下一轮直接验证。</p>
+          <span class="tag">闭环优化</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 脚本分镜 -->
+  <section class="section alt" id="script" aria-labelledby="scriptTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="短视频带货团队在白板前讨论分镜脚本与选题安排" width="900" height="600" loading="lazy">
+          <figcaption>分镜讨论结束前，务必确认每个镜头的商品卖点和字幕重点。</figcaption>
+        </figure>
+        <div class="text">
+          <span class="kicker">内容核心</span>
+          <h2 id="scriptTitle">脚本与分镜：短视频带货的详细流程里最容易省略、也最不该省略的一步</h2>
+          <p>没有脚本的拍摄，通常会出现三种浪费：一是片段拍了很多却剪不出一条完整逻辑；二是同一个卖点反复讲，观众提前划走；三是商品关键细节没拍到，只能重拍。把脚本写细，本质是在拍摄前就把转化路径想明白。</p>
+          <p>一份合格的短视频带货脚本，通常拆成五段：</p>
+          <ul>
+            <li><strong>钩子段（0—3 秒）</strong>：用结果、反差或问题抓住注意力，直接给观众留下的理由。</li>
+            <li><strong>痛点段（3—8 秒）</strong>：描述具体使用场景中的困扰，让目标人群对号入座。</li>
+            <li><strong>演示段（8—22 秒）</strong>：真实展示商品如何解决问题，镜头要给到细节和使用前后差异。</li>
+            <li><strong>信任段（22—30 秒）</strong>：补充材质、参数、售后或真实反馈，降低决策顾虑。</li>
+            <li><strong>行动段（结尾 3—5 秒）</strong>：明确提示下一步动作，价格锚点与优惠信息说清楚。</li>
+          </ul>
+          <p>分镜表至少包含四列：镜号、景别、画面内容、台词字幕。团队协作时再加一列道具准备，能显著减少现场找东西的时间。拍摄前把商品按镜头顺序摆好，一次拍完所有素材，是提高效率的常规做法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 环节筛选与资讯 -->
+  <section class="section" id="filter" aria-labelledby="filterTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">环节查找</span>
+        <h2 id="filterTitle">按环节查要点：把流程拆成可反复查阅的卡片</h2>
+        <p>执行中回看这份简报，可以按环节筛选，也可以直接搜索关键词。每张卡片对应真实操作中的判断点，适合团队内部快速对齐。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按环节筛选">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="prep" type="button">定位选品</button>
+        <button class="chip" data-cat="content" type="button">脚本拍摄</button>
+        <button class="chip" data-cat="ops" type="button">发布投流</button>
+        <button class="chip" data-cat="review" type="button">数据复盘</button>
+      </div>
+
+      <div class="search-box">
+        <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px;">搜索流程要点</label>
+        <input id="searchInput" type="search" placeholder="搜索要点，例如：完播率、钩子、人群包、售后">
+        <button type="button" id="searchBtn">筛选</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-cat="prep" data-key="定位 人群 画像 人设 品类">
+          <figure><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=70" alt="运营人员在笔记上梳理短视频带货账号的人群画像与品类定位" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>定位阶段先定人群，再定品类</h3>
+            <p>人群画像越具体，选品越不容易跑偏。建议写下三条真实用户描述，再反推他们愿意为什么样的商品和表达方式停留。</p>
+            <div class="news-meta">
+              <span>定位选品 · 12月3日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="26">👍 <span>26</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="prep" data-key="选品 样品 库存 售后 客单价">
+          <figure><img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=700&q=70" alt="桌面上摆放的多件短视频带货测试样品与价格标签" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>小批量测试选品的四条底线</h3>
+            <p>需求真实、客单价匹配、供应稳定、售后可控。测试期优先选退货率低、解释成本低的商品，减少内容之外的消耗。</p>
+            <div class="news-meta">
+              <span>定位选品 · 12月2日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="18">👍 <span>18</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="content" data-key="钩子 前3秒 开头 完播率">
+          <figure><img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="手机屏幕上的短视频剪辑时间线，展示前3秒钩子的剪辑处理" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>前 3 秒钩子常见的四种写法</h3>
+            <p>结果前置、反差对比、问题提问和场景代入。选择哪一种取决于商品属性和目标人群，同一款商品可以用四种钩子各拍一版做对照。</p>
+            <div class="news-meta">
+              <span>脚本拍摄 · 12月1日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="41">👍 <span>41</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="content" data-key="分镜 拍摄 剪辑 字幕 封面">
+          <figure><img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=700&q=70" alt="短视频带货拍摄现场，主播在补光灯前演示商品并配合分镜表" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>拍摄前必须确认的三件事</h3>
+            <p>商品摆位是否按镜头顺序准备好、收音是否测试过、字幕规范是否统一。这三件事做到位，返工率会明显下降。</p>
+            <div class="news-meta">
+              <span>脚本拍摄 · 11月30日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="33">👍 <span>33</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="ops" data-key="发布 挂车 标签 优惠 时段">
+          <figure><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="运营人员在电脑前检查短视频带货发布设置与商品链接" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>发布前的五项检查</h3>
+            <p>标题关键词、话题标签、商品链接、优惠生效时间、评论区置顶。任一项出错，都会让视频流量白白流失，检查只需两分钟。</p>
+            <div class="news-meta">
+              <span>发布投流 · 11月29日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="22">👍 <span>22</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="ops" data-key="投流 预算 人群包 转化成本 放量">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=700&q=70" alt="短视频带货后台数据看板，显示投流预算与转化成本曲线" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>投流放量的三步节奏</h3>
+            <p>小预算测人群、中等预算测素材、稳定后再阶梯放量。每一步都设定止损线，转化成本超过可承受值就停止，不带情绪加预算。</p>
+            <div class="news-meta">
+              <span>发布投流 · 11月28日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="37">👍 <span>37</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="review" data-key="复盘 完播率 点击率 转化率 客单价">
+          <figure><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="团队在会议桌前用表格复盘短视频带货的完播率与转化数据" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>四项核心指标的解读顺序</h3>
+            <p>先看完播率判断内容是否留人，再看点击率判断兴趣是否成立，接着看转化率判断承接是否顺畅，最后看客单价判断商业效率。</p>
+            <div class="news-meta">
+              <span>数据复盘 · 11月27日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="29">👍 <span>29</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-cat="review" data-key="迭代 优化 测试 对比 结论">
+          <figure><img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="短视频带货团队围绕复盘结论讨论下一轮内容迭代方向" width="700" height="440" loading="lazy"></figure>
+          <div class="news-body">
+            <h3>把复盘结论变成下一轮动作</h3>
+            <p>结论要具体到可执行：换哪种钩子、改哪个演示镜头、调整哪个价格锚点。每轮只改一个变量，才能判断究竟是什么在起作用。</p>
+            <div class="news-meta">
+              <span>数据复盘 · 11月26日</span>
+              <div class="news-actions">
+                <button class="icon-btn like" type="button" data-count="15">👍 <span>15</span></button>
+                <button class="icon-btn save" type="button">☆ <span>收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配要点，试试“完播率”“钩子”“人群包”或切换其他环节。</p>
+    </div>
+  </section>
+
+  <!-- 数据复盘 -->
+  <section class="section alt" id="data" aria-labelledby="dataTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">数据视角</span>
+        <h2 id="dataTitle">复盘不是看一个数字，而是看链路在哪一环漏水</h2>
+        <p>短视频带货的详细流程走到最后一步，靠的是数据把经验固定下来。同一条视频，不同指标指向不同问题，先定位环节，再决定改内容还是改投放。</p>
+      </div>
+      <div class="kpi-row">
+        <div class="kpi"><b>完播率</b><span>判断开头钩子是否有效，偏低优先改前 3 秒与节奏。</span></div>
+        <div class="kpi"><b>点击率</b><span>判断商品呈现是否打动人，偏低优先改演示镜头与卖点顺序。</span></div>
+        <div class="kpi"><b>转化率</b><span>判断承接是否顺畅，偏低优先查价格、优惠与详情页信息。</span></div>
+        <div class="kpi"><b>客单价</b><span>判断商业效率，偏低考虑组合装与关联推荐，而不是一味降价。</span></div>
+      </div>
+      <div class="split" style="margin-top:1.8rem;">
+        <div class="text">
+          <h3>三张表把复盘做轻</h3>
+          <p>第一张表记录每条视频的基础数据，包括时长、发布时间、完播率与点击率；第二张表记录素材变量，比如钩子类型、演示方式、字幕重点；第三张表记录投放情况与转化成本。三张表连起来，能快速看出哪种组合在同类内容里表现更好。</p>
+          <p>复盘频次不必过高，每条视频发布后 48 小时内记录一次，每周集中比对一次，就足够支撑迭代判断。把每次结论写进脚本模板，下一轮拍摄时直接复用有效部分，流程才真正沉淀为团队能力。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=900&q=70" alt="桌面上摊开的数据复盘表格与计算器，用于分析短视频带货表现" width="900" height="600" loading="lazy">
+          <figcaption>复盘表越轻，团队越愿意每周坚持填写。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">问题解答</span>
+        <h2 id="faqTitle">关于短视频带货的详细流程，被问得最多的五个问题</h2>
+        <p>点击问题展开答案，建议先看与当前阶段最相关的一条。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频带货的详细流程第一步该做什么？</button>
+          <div class="faq-a"><p>先做账号定位与人货匹配。明确目标人群、主推品类和内容风格，让主页形象与内容表达一致，再进入选品环节。定位不清时边拍边换方向，账号标签会变乱，后续流量也难以稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手每天发布几条视频比较合适？</button>
+          <div class="faq-a"><p>前期建议每天稳定发布 1 到 2 条，重点是把素材量和测试节奏稳住。发布数量不是越多越好，留出时间看完播率与点击率的变化，才能让每一条视频都有积累价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投流应该在什么阶段开始？</button>
+          <div class="faq-a"><p>自然流量下完播率和点击率表现稳定之后再小额投放。先测人群包，再测素材，确认转化成本可接受后阶梯放量。没有内容基础的投流，等于把预算交给不确定性。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">商品详情页与视频内容要怎么配合？</button>
+          <div class="faq-a"><p>视频负责讲清核心卖点和购买场景，详情页负责补充参数、材质、售后与真实评价。两边口径要一致，视频里强调的卖点在详情页要能被快速找到，否则用户会在犹豫中离开。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">复盘应该优先改内容还是改投放？</button>
+          <div class="faq-a"><p>看指标落点。完播率偏低说明内容留不住人，优先改钩子和节奏；点击率正常而转化率低，优先查价格、优惠和承接页面；转化正常但成本高，再调整投放结构。先顺着数据找原因，再决定改哪里。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 同行观点 -->
+  <section class="section alt" id="comments" aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">同行观点</span>
+        <h2 id="commentTitle">一线执行者的三条经验补充</h2>
+        <p>来自不同环节的实践反馈，补充在七个环节之外，供团队讨论时参考。</p>
+      </div>
+      <ul class="comment-list">
+        <li>
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><strong>陈明 · 内容负责人</strong><span>｜ 剪辑规范</span></div>
+          <p>“把字幕规范和音乐库提前定下来，比每条视频临时找素材省一半时间。短视频带货的详细流程里，标准化生产是最容易被忽略的一环，但也是最早见效的一环。”</p>
+        </li>
+        <li>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><strong>周岚 · 投放负责人</strong><span>｜ 预算管理</span></div>
+          <p>“预算不是胆量问题，是计算问题。每条视频提前算好可接受的转化成本，到线就停，后面的复盘才有干净的样本可以比较。”</p>
+        </li>
+        <li>
+          <div class="who"><span class="avatar" aria-hidden="true">宋</span><strong>宋迟 · 选品负责人</strong><span>｜ 供应链</span></div>
+          <p>“选品阶段多问一句售后怎么处理，能省掉后面大量精力。退货率低的商品，往往内容解释成本也低，适合作为新手的第一批测试对象。”</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>流衡短视频带货</h4>
+        <p>专注梳理短视频带货的详细流程，把定位、选品、脚本、拍摄、发布、投流与复盘拆成可执行的步骤，帮助个人与团队搭建稳定的内容生意。</p>
+      </div>
+      <div>
+        <h4>流程导航</h4>
+        <ul>
+          <li><a href="#flow">七步流程总览</a></li>
+          <li><a href="#script">脚本与分镜设计</a></li>
+          <li><a href="#filter">按环节查要点</a></li>
+          <li><a href="#data">数据复盘方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见问题</h4>
+        <ul>
+          <li><a href="#faq">第一步做什么</a></li>
+          <li><a href="#faq">发布频次建议</a></li>
+          <li><a href="#faq">投流启动时机</a></li>
+          <li><a href="#faq">复盘优先级</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li><a href="#comments">同行观点</a></li>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#" id="footerReport">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 流衡短视频带货 · 内容更新时间 2026-12-03</span>
+      <span>短视频带货的详细流程解析</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">发现问题，欢迎反馈</h3>
+    <p>如果你在流程要点中发现描述不清、顺序有误或内容过时的部分，可以在这里留下说明。我们会结合最新执行情况统一修订。</p>
+    <p><strong>反馈范围</strong>：环节步骤、指标解释、清单完整性、常见问题答案。</p>
+    <p><strong>处理方式</strong>：收集后在下一轮内容更新时对照修订，并在页面上同步更新日期。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.news-card'));
+  var activeCat = 'all';
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var okCat = activeCat === 'all' || card.dataset.cat === activeCat;
+      var text = (card.textContent + ' ' + (card.dataset.key || '')).toLowerCase();
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){ showToast('已按关键词筛选要点'); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n = n - 1;
+      } else {
+        btn.classList.add('liked');
+        n = n + 1;
+        showToast('已点赞，感谢你的认可');
+      }
+      btn.dataset.count = n;
+      span.textContent = n;
+      btn.setAttribute('aria-pressed', btn.classList.contains('liked') ? 'true' : 'false');
+    });
+  });
+
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var saved = btn.classList.toggle('saved');
+      span.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，方便回看' : '已取消收藏');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    });
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var footerReport = document.getElementById('footerReport');
+  footerReport.addEventListener('click', function(e){
+    e.preventDefault();
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask){ modalMask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){ modalMask.classList.remove('show'); }
+  });
+})();
+</script>
+</body>
+</html>
